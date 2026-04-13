@@ -1,0 +1,296 @@
+Running on node(s): della-l09g6
+CUDA_VISIBLE_DEVICES: 0
+della-l09g6
+Sat Apr 11 21:09:14 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.58.03              Driver Version: 595.58.03      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:81:00.0 Off |                    0 |
+| N/A   30C    P0             60W /  500W |       0MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+============================================================
+Hardware / job environment info
+============================================================
+Hostname: della-l09g6
+SLURM job ID: 6869292
+SLURM node list: della-l09g6
+CUDA_VISIBLE_DEVICES: 0
+CPU: AMD EPYC 7413 24-Core Processor
+GPU(s):
+  NVIDIA A100-SXM4-80GB, 81920 MiB, 595.58.03
+CUDA-Q target: nvidia
+Requested CUDA-Q backend: nvidia
+============================================================
+
+============================================================
+Warm-up run (not written to CSV)
+============================================================
+
+method = star, num_qubits = 3
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 238.57 ms | score time: 0.70 ms
+
+============================================================
+Timed repetition 1/3
+============================================================
+
+method = ladder, num_qubits = 3
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 24.70 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 4
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 23.60 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 5
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 23.55 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 6
+  With 0.0% error probability, GHZ score = 0.9996 | sim time: 24.98 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 7
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 28.76 ms | score time: 0.08 ms
+
+method = ladder, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 23.09 ms | score time: 0.08 ms
+
+method = ladder, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 24.50 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 24.50 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 3
+  With 0.0% error probability, GHZ score = 0.9995 | sim time: 24.71 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 4
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 28.15 ms | score time: 0.08 ms
+
+method = logdepth, num_qubits = 5
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 25.26 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 6
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 26.42 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 7
+  With 0.0% error probability, GHZ score = 0.9996 | sim time: 28.24 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 8
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 31.22 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9991 | sim time: 33.34 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9996 | sim time: 38.31 ms | score time: 0.09 ms
+
+method = star, num_qubits = 3
+  With 0.0% error probability, GHZ score = 0.9992 | sim time: 21.73 ms | score time: 0.07 ms
+
+method = star, num_qubits = 4
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 21.64 ms | score time: 0.08 ms
+
+method = star, num_qubits = 5
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 22.12 ms | score time: 0.07 ms
+
+method = star, num_qubits = 6
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 23.07 ms | score time: 0.07 ms
+
+method = star, num_qubits = 7
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 23.69 ms | score time: 0.07 ms
+
+method = star, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9996 | sim time: 31.09 ms | score time: 0.09 ms
+
+method = star, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9994 | sim time: 23.29 ms | score time: 0.07 ms
+
+method = star, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 23.31 ms | score time: 0.07 ms
+
+============================================================
+Timed repetition 2/3
+============================================================
+
+method = ladder, num_qubits = 3
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 21.80 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 4
+  With 0.0% error probability, GHZ score = 0.9995 | sim time: 22.07 ms | score time: 0.08 ms
+
+method = ladder, num_qubits = 5
+  With 0.0% error probability, GHZ score = 0.9997 | sim time: 22.07 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 6
+  With 0.0% error probability, GHZ score = 0.9983 | sim time: 26.41 ms | score time: 0.08 ms
+
+method = ladder, num_qubits = 7
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 22.74 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9992 | sim time: 22.95 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9993 | sim time: 22.97 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9996 | sim time: 23.39 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 3
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 23.19 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 4
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 28.33 ms | score time: 0.09 ms
+
+method = logdepth, num_qubits = 5
+  With 0.0% error probability, GHZ score = 0.9986 | sim time: 25.47 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 6
+  With 0.0% error probability, GHZ score = 0.9996 | sim time: 26.75 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 7
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 28.26 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9996 | sim time: 30.24 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9994 | sim time: 32.74 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 38.64 ms | score time: 0.09 ms
+
+method = star, num_qubits = 3
+  With 0.0% error probability, GHZ score = 0.9994 | sim time: 21.99 ms | score time: 0.08 ms
+
+method = star, num_qubits = 4
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 21.88 ms | score time: 0.07 ms
+
+method = star, num_qubits = 5
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 21.91 ms | score time: 0.08 ms
+
+method = star, num_qubits = 6
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 22.41 ms | score time: 0.07 ms
+
+method = star, num_qubits = 7
+  With 0.0% error probability, GHZ score = 0.9997 | sim time: 23.22 ms | score time: 0.07 ms
+
+method = star, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9997 | sim time: 27.08 ms | score time: 0.09 ms
+
+method = star, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9988 | sim time: 23.50 ms | score time: 0.07 ms
+
+method = star, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9991 | sim time: 23.47 ms | score time: 0.07 ms
+
+============================================================
+Timed repetition 3/3
+============================================================
+
+method = ladder, num_qubits = 3
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 21.87 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 4
+  With 0.0% error probability, GHZ score = 0.9994 | sim time: 22.15 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 5
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 22.87 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 6
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 26.90 ms | score time: 0.08 ms
+
+method = ladder, num_qubits = 7
+  With 0.0% error probability, GHZ score = 0.9992 | sim time: 23.19 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 22.97 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9992 | sim time: 23.18 ms | score time: 0.07 ms
+
+method = ladder, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 23.81 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 3
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 24.95 ms | score time: 0.08 ms
+
+method = logdepth, num_qubits = 4
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 28.71 ms | score time: 0.08 ms
+
+method = logdepth, num_qubits = 5
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 25.77 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 6
+  With 0.0% error probability, GHZ score = 0.9986 | sim time: 27.18 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 7
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 28.52 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9992 | sim time: 30.46 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 9
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 33.08 ms | score time: 0.07 ms
+
+method = logdepth, num_qubits = 10
+  With 0.0% error probability, GHZ score = 0.9998 | sim time: 38.85 ms | score time: 0.09 ms
+
+method = star, num_qubits = 3
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 22.13 ms | score time: 0.07 ms
+
+method = star, num_qubits = 4
+  With 0.0% error probability, GHZ score = 0.9994 | sim time: 22.13 ms | score time: 0.07 ms
+
+method = star, num_qubits = 5
+  With 0.0% error probability, GHZ score = 0.9990 | sim time: 22.18 ms | score time: 0.07 ms
+
+method = star, num_qubits = 6
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 22.84 ms | score time: 0.07 ms
+
+method = star, num_qubits = 7
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 23.55 ms | score time: 0.07 ms
+
+method = star, num_qubits = 8
+  With 0.0% error probability, GHZ score = 0.9999 | sim time: 27.75 ms | score time: 0.08 ms
+
+method = star, num_qubits = 9
+  With 0.0% error probability, GHZ score = 0.9992 | sim time: 23.57 ms | score time: 0.07 ms
+
+method = star, num_qubits = 10
+  With 0.0% error probability, GHZ score = 1.0000 | sim time: 23.49 ms | score time: 0.07 ms
+
+Wrote results to ghz_timing_results_cudaq_excludingwarmup_ordered.csv
+	Command being timed: "srun python3 ghzgputiming.py"
+	User time (seconds): 0.00
+	System time (seconds): 0.00
+	Percent of CPU this job got: 0%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10736
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1307
+	Voluntary context switches: 39
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
